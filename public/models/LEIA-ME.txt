@@ -1,0 +1,5 @@
+Para ativar o reconhecimento, coloque nesta pasta os pesos oficiais do @vladmandic/face-api:
+- tiny_face_detector_model-weights_manifest.json e shard(s)
+- face_landmark_68_tiny_model-weights_manifest.json e shard(s)
+- face_recognition_model-weights_manifest.json e shard(s)
+Confirme as licenças antes de redistribuir. Não coloque fotos pessoais ou descritores neste repositório.
